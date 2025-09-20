@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.heroText {
+    background-color: black;
+    padding: 50px;
+    flex: 2;
+    color: white;
+    font-size: 48px;
+    display: flex;
+    flex-direction: column;
+    padding-top: 30vh;
+    padding-left: 10%;
+}
+
+.heroText h1{
+    font-size: 156px;
+}
+
+.heroImage {
+    background-color: black;
+    display: flex;
+    flex: 1;
+    height: 100vh;
+    justify-content: center;
+    padding-top: 15vh;
+    padding-right:10%;
+
+}
+
+.profile{
+
+    width: 900px;
+    height: 900px;
+    border-radius: 50%;
+}
+
+@media (max-width: 1600px){
+    .heroText h1{
+        font-size: 100px;
+    }
+    .profile{
+        width: 600px;
+        height: 600px;
+    }
+
+}
+
+@media(max-width: 1000px){
+    .profile{
+       display: none;
+    }
+    .navbar{
+        display: none;
+    }
+}
